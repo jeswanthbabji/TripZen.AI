@@ -1,0 +1,36 @@
+Mood,Place,Budget,Type
+Adventure,Manali,15000,Hills
+Adventure,Rishikesh,12000,River
+Adventure,Leh Ladakh,25000,Mountains
+Adventure,Spiti Valley,22000,Hills
+Adventure,Goa Water Sports,18000,Beach
+
+Relax,Goa,20000,Beach
+Relax,Pondicherry,10000,Beach
+Relax,Kerala Alleppey,17000,Backwaters
+Relax,Gokarna,12000,Beach
+Relax,Andaman,30000,Island
+
+Romantic,Ooty,8000,Hills
+Romantic,Munnar,9000,Hills
+Romantic,Udaipur,16000,Lake City
+Romantic,Shimla,14000,Hills
+Romantic,Srinagar,20000,Valley
+
+Solo,Hampi,7000,Historic
+Solo,Varkala,10000,Beach
+Solo,Kasol,12000,Hills
+Solo,Jaipur,15000,City
+Solo,Rishikesh,11000,River
+
+Nature,Coorg,11000,Forest
+Nature,Wayanad,13000,Forest
+Nature,Meghalaya,22000,Waterfalls
+Nature,Sundarbans,18000,Forest
+Nature,Mount Abu,10000,Hills
+
+Party,Mumbai,18000,City
+Party,Bangalore,16000,City
+Party,Goa Nightlife,22000,Beach
+Party,Pune,15000,City
+Party,Hyderabad,14000,City

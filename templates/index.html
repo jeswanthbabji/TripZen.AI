@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>TripZen AI</title>
+</head>
+
+<body style="font-family:Arial; text-align:center;">
+
+    <h1>TripZen AI</h1>
+
+    <form action="/generate" method="POST">
+
+        <select name="mood">
+
+            <option>Adventure</option>
+            <option>Relax</option>
+            <option>Romantic</option>
+            <option>Solo</option>
+            <option>Nature</option>
+            <option>Party</option>
+
+        </select>
+
+        <br><br>
+
+        <button type="submit">
+            Generate Smart Trip
+        </button>
+
+    </form>
+
+    {% if destination %}
+
+    <h2>Destination: {{ destination }}</h2>
+
+    <h3>Budget: ₹ {{ budget }}</h3>
+
+    <h3>Type: {{ trip_type }}</h3>
+
+    <a href="/map">
+        Open Map
+    </a>
+
+    {% endif %}
+
+</body>
+</html>

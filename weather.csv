@@ -1,0 +1,36 @@
+Place,Temperature,Climate,Humidity,Rain
+Manali,18°C,Cold,72%,Medium
+Rishikesh,27°C,Pleasant,60%,Low
+Leh Ladakh,10°C,Cold,40%,Low
+Spiti Valley,8°C,Snowy,55%,Low
+Goa Water Sports,32°C,Sunny,68%,Low
+
+Goa,31°C,Sunny,70%,Low
+Pondicherry,33°C,Sunny,74%,Low
+Kerala Alleppey,29°C,Rainy,85%,High
+Gokarna,30°C,Cloudy,72%,Medium
+Andaman,28°C,Rainy,88%,High
+
+Ooty,20°C,Foggy,80%,High
+Munnar,22°C,Rainy,85%,High
+Udaipur,34°C,Hot,40%,Low
+Shimla,16°C,Cold,74%,Medium
+Srinagar,14°C,Snowy,88%,High
+
+Hampi,35°C,Hot,42%,Low
+Varkala,30°C,Cloudy,76%,Medium
+Kasol,17°C,Cold,69%,Medium
+Jaipur,38°C,Hot,30%,Low
+Rishikesh,27°C,Pleasant,60%,Low
+
+Coorg,24°C,Rainy,82%,High
+Wayanad,23°C,Rainy,86%,High
+Meghalaya,19°C,Rainy,90%,High
+Sundarbans,31°C,Humid,92%,Medium
+Mount Abu,25°C,Pleasant,55%,Low
+
+Mumbai,33°C,Humid,79%,Medium
+Bangalore,28°C,Cloudy,65%,Low
+Goa Nightlife,31°C,Sunny,70%,Low
+Pune,29°C,Pleasant,58%,Low
+Hyderabad,36°C,Hot,45%,Low
